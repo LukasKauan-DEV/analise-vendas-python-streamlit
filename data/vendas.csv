@@ -1,0 +1,21 @@
+data_pedido,cliente,produto,categoria,regiao,quantidade,preco_unitario,desconto
+2024-01-05,Empresa A,Notebook,Eletronicos,Sul,2,3500,0.05
+2024-01-06,Empresa B,Mouse,Eletronicos,Sudeste,5,80,0.00
+2024-01-07,Empresa C,Cadeira,Moveis,Sul,1,900,0.10
+2024-01-08,Empresa A,Teclado,Eletronicos,Sul,3,120,0.00
+2024-01-09,Empresa D,Mesa,Moveis,Nordeste,2,700,0.15
+2024-01-10,Empresa E,Monitor,Eletronicos,Sudeste,2,1200,0.05
+2024-02-01,Empresa B,Notebook,Eletronicos,Sudeste,1,3500,0.00
+2024-02-03,Empresa C,Mouse,Eletronicos,Sul,4,80,0.00
+2024-02-05,Empresa A,Cadeira,Moveis,Sul,2,900,0.05
+2024-02-07,Empresa F,Mesa,Moveis,Norte,1,700,0.00
+2024-02-10,Empresa G,Monitor,Eletronicos,Sudeste,3,1200,0.10
+2024-02-12,Empresa H,Teclado,Eletronicos,Centro-Oeste,6,120,0.00
+2024-03-01,Empresa A,Notebook,Eletronicos,Sul,1,3500,0.00
+2024-03-02,Empresa D,Mouse,Eletronicos,Nordeste,3,80,0.00
+2024-03-03,Empresa E,Mesa,Moveis,Sudeste,1,700,0.05
+2024-03-05,Empresa C,Monitor,Eletronicos,Sul,2,1200,0.00
+2024-03-07,Empresa F,Cadeira,Moveis,Norte,2,900,0.10
+2024-03-10,Empresa G,Teclado,Eletronicos,Sudeste,4,120,0.00
+2024-03-12,Empresa H,Mouse,Eletronicos,Centro-Oeste,5,80,0.00
+2024-03-15,Empresa B,Notebook,Eletronicos,Sudeste,2,3500,0.05
